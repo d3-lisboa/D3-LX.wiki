@@ -1,4 +1,4 @@
-### The Problem
+## The Problem
 
 So far we have been working with data that looks like this
 
@@ -19,7 +19,7 @@ But what if we have data that looks like this?
 
 This is a common d3 issue. Long Data vs Wide Data. And sometimes we want to convert from one to the other. We might want both formats, and we might want to switch formats too, depending on what we want to group
 
-### Switching from Long Data to Wide Data
+## Switching from Long Data to Wide Data
 
 this is how to convert wide data
 
@@ -29,7 +29,7 @@ to long data
 
 [[images/long.jpeg]]
 
-## How to
+### How to
 
 ```
     var orig_data = dsv.parse(raw);
@@ -53,13 +53,13 @@ to long data
 4) Every Value from a Column goes into "price"
 5) We ignore columns that we aren't converting
 
-### Switching from Wide Data to Long Data
+## Switching from Wide Data to Long Data
 
 TODO
 
 Depending how we are nesting or presenting data, we might want to do the opposite. Haven't done that yet, but its in the links below
 
-### References
+## References
 
 http://jonathansoma.com/tutorials/d3/wide-vs-long-data/
 https://www.google.com/search?q=d3+wide+data+long+data+converting
