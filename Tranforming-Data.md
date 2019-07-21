@@ -21,6 +21,14 @@ This is a common d3 issue. Long Data vs Wide Data. And sometimes we want to conv
 
 ### Switching from Long Data to Wide Data
 
+this is how to convert wide data
+
+[[images/wide.jpeg]]
+
+to long data
+
+[[images/long.jpeg]]
+
 ```
     var orig_data = dsv.parse(raw);
     var data = [];
@@ -37,9 +45,19 @@ This is a common d3 issue. Long Data vs Wide Data. And sometimes we want to conv
   console.table(data)
 ```
 
-this is how to convert wide data to long data
+1) We are making 3 NEW columns, "date", "price", and "country"
+2) Everything from "iyear" is pushed into "date"
+3) Every Column Name is pushed into "country"
+4) Every Value from a Column goes into "price"
+5) We ignore columns that we aren't converting
 
-[[images/wide.jpeg]]
+### Switching from Wide Data to Long Data
 
+TODO
+
+Depending how we are nesting or presenting data, we might want to do the opposite. Haven't done that yet, but its in the links below
+
+### References
 
 http://jonathansoma.com/tutorials/d3/wide-vs-long-data/
+https://www.google.com/search?q=d3+wide+data+long+data+converting
