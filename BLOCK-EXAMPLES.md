@@ -22,6 +22,10 @@ How to load CSV data with a custom delimiter & Parse Date & Time
 
 _[D3.JS V4 LOAD WITH DSV AND PARSE DATA](https://fabiofranchino.com/blog/d3js-v4-round2/)_
 
+How to nest data 
+
+[D3 NEST](https://amber.rbind.io/2017/05/02/nesting/)
+
 Gareth's forked version: Terrorist Incidents in the EU 1970-2014 (multi line and area fork)
 
 _[Block](https://bl.ocks.org/cerico/9b23469eb1d72b6fc73feb8ae3e07b3e)_ | _[Repo](https://github.com/d3-lisboa/EU-Terrorism-Area-Chart)_
