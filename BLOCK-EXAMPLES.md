@@ -24,7 +24,7 @@ _[D3.JS V4 LOAD WITH DSV AND PARSE DATA](https://fabiofranchino.com/blog/d3js-v4
 
 How to nest data 
 
-_[D3 NEST - Nesting and Accessing Data in D3v4](https://amber.rbind.io/2017/05/02/nesting/)_
+_[D3 NEST - NESTING AND ACCESSING DATA IN D3V4](https://amber.rbind.io/2017/05/02/nesting/)_
 
 Gareth's forked version: Terrorist Incidents in the EU 1970-2014 (multi line and area fork)
 
